@@ -1,0 +1,27 @@
+body{background-image:url('novij.jpg');
+background-size: cover;
+display: flex;
+justify-content: center;
+}
+
+.countdown-container {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 2em;
+}
+.timer-block {
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+    min-width: 60px;
+}
+.conte{border: 2px solid rgb(224, 228, 0);
+width: fit-content;
+padding: 10px;
+border-radius: 10px;}
+h2{color: #f0f0f0;}
